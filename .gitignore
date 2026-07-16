@@ -1,0 +1,12 @@
+Library/
+Logs/
+obj/
+.vs/
+.vscode/
+UserSettings/
+*.csproj
+*.slnx
+.opencode/
+graphify-out/
+opencode.json
+.vsconfig

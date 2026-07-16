@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: fe435e309b8af4e41b27b4f30f57fbb4
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - ballPref: {instanceID: 0}
+  - bridgePref: {instanceID: 0}
+  - bridgeStartPos: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - bridge
+  - ball
+  - powerBall
+  - bottom
+  - powFaster
+  - powBigBall
+  - powLaser
+  - powMultiBall
+  - powDeath
+  - powSlower
+  - powExpandBridge
+  - powShrinkBridge
+  - laser
+  - gameManager
+  - brick
+  - border
+  - staticbrick
+  - gameData
+  - canvas
+  - volume
+  - music
+  - sounds
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
